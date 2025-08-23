@@ -54,7 +54,7 @@
     "got": "^14.0.0",
     "http-proxy-agent": "^7.0.2",
     "https-proxy-agent": "^7.0.6",
-    "inquirer": "^9.2.12",
+    "inquirer": "^12.9.3",
     "js-yaml": "^4.1.0",
     "ora": "^8.0.1",
     "update-notifier": "^7.0.0",
